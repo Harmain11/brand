@@ -1,0 +1,82 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+
+# Dependencies
+node_modules/
+vendor/
+venv/
+.venv/
+
+# Environment files
+.env
+.env.local
+.env.production
+.env.development
+.env.staging
+.npmrc
+.pypirc
+
+# Python
+__pycache__/
+*.pyc
+
+# Build folders
+dist/
+build/
+.next/
+.cache/
+coverage/
+
+# Editor
+.idea/
+.vscode/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Keys and private files
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+wallet.json
+seed.txt
+seedphrase.txt
+mnemonic.txt
+password.txt
+passwords.txt
+credentials.json
+service-account.json
+firebase-adminsdk.json
+google-services.json
+
+# Large files automatically excluded by script
